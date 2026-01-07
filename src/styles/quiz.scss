@@ -1,0 +1,128 @@
+.quiz_container {
+    padding: 10px;
+    background-color: #FBFBFB;
+  
+    .quiz_header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 36px;
+  
+      &_left {
+        display: flex;
+        padding-left: 28px;
+        width: 50%;
+      }
+  
+      .text_test {
+        padding-left: 3px;
+        width: 14%;
+  
+        h4 {
+          color: #2A2431;
+          font-size: 18px;
+          font-weight: 600;
+        }
+  
+        p {
+          color: #888888;
+          font-size: 14px;
+        }
+      }
+  
+      .prograsse_bar {
+        padding-left: 6px;
+        width: 86%;
+  
+        p {
+          font-size: 14px;
+          font-weight: bold;
+          color: #6A6A6A;
+          margin-bottom: 5px;
+          margin-left: 50px;
+        }
+  
+        .progress {
+          position: relative;
+          width: 630px;
+          height: 5px;
+          border-radius: 40px;
+          background-color: #e5efff;
+  
+          .progress_fill {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 5px;
+            border-radius: 40px;
+            background-color: #235bb4;
+          }
+        }
+      }
+    }
+  
+    .quiz_content {
+      background-color: white;
+      width: 84%;
+      margin: auto;
+      padding: 14px;
+      border-radius: 20px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+  
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+  
+    .button_container {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 14px;
+    }
+  
+    @media (max-width: 567px) {
+      .quiz_header {
+        flex-direction: column;
+        align-items: center;
+      }
+  
+      .quiz_content {
+        width: 100%;
+        padding: 10px;
+      }
+  
+      .prograsse_bar .progress {
+        width: 100%;
+      }
+    }
+  
+    @media (min-width: 568px) and (max-width: 991px) {
+      .quiz_header {
+        flex-direction: row;
+        justify-content: space-around;
+      }
+  
+      .quiz_content {
+        width: 90%;
+      }
+  
+      .prograsse_bar .progress {
+        width: 80%;
+      }
+    }
+  
+    @media (min-width: 992px) {
+      .quiz_header {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+  
+      .quiz_content {
+        width: 84%;
+      }
+    }
+  }
+  

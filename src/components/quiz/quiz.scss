@@ -1,0 +1,92 @@
+// // .quiz-container {
+// //     max-width: 600px;
+// //     margin: 0 auto;
+// //     padding: 20px;
+// //     text-align: center;
+  
+// //     .question {
+// //       margin-bottom: 20px;
+  
+// //       h3 {
+// //         margin-bottom: 15px;
+// //       }
+  
+// //       div {
+// //         margin: 10px 0;
+// //       }
+// //     }
+  
+// //     .navigation {
+// //       button {
+// //         margin: 0 10px;
+// //         padding: 10px 20px;
+// //         cursor: pointer;
+// //       }
+// //     }
+// //   }
+
+
+// .container {
+//   display: flex;
+//   flex-direction: column;
+//   align-items: center;
+//   justify-content: center;
+//   height: 100vh;
+//   padding: 1rem;
+
+//   .content {
+//     width: 100%;
+//     max-width: 400px;
+//     text-align: center;
+
+//     .title {
+//       font-size: 1.2rem;
+//       font-weight: bold;
+//       margin-bottom: 1rem;
+//     }
+
+//     .progress-bar {
+//       width: 100%;
+//       height: 10px;
+//       background: #ddd;
+//       border-radius: 5px;
+//       overflow: hidden;
+
+//       .progress {
+//         height: 100%;
+//         background: #007bff;
+//         transition: width 0.3s ease-in-out;
+//       }
+//     }
+
+//     .progress-text,
+//     .time-left {
+//       margin-top: 0.5rem;
+//     }
+
+//     .next-button {
+//       margin-top: 1rem;
+//       padding: 0.5rem 1rem;
+//       background: #007bff;
+//       color: #fff;
+//       border: none;
+//       border-radius: 5px;
+//       cursor: pointer;
+//       transition: background 0.2s ease-in-out;
+
+//       &:hover {
+//         background: #0056b3;
+//       }
+//     }
+//   }
+
+//   .result {
+//     text-align: center;
+
+//     .result-text {
+//       font-size: 1.5rem;
+//       font-weight: bold;
+//       color: red;
+//     }
+//   }
+// }
